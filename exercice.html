@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="bootstrap-5.3.8-dist/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+</head>
+<body>
+   
+    <script src="bootstrap-5.3.8-dist/bootstrap-5.3.8-dist/js/bootstrap.min.js"></script>
+   <!-- SIDEBAR -->
+<div class="sidebar">
+    <h2>E-Learning</h2>
+    <ul>
+        <li>Dashboard</li>
+       <a href="utilisateur.html"><li>Utilisateurs</li></a> 
+        <li>Cours</li>
+        <li>Quiz</li>
+        <li>Statistiques</li>
+        <li>Déconnexion</li>
+    </ul>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="main">
+
+    <!-- HEADER -->
+    <div class="header">
+        <h1>Tableau de bord Administrateur</h1>
+        <p>Bienvenue, Admin</p>
+    </div>
+
+    <!-- SUMMARY CARDS -->
+    <div class="cards">
+        <div class="card">
+            <h3>Étudiants</h3>
+            <p>250</p>
+        </div>
+        <div class="card">
+            <h3>Cours</h3>
+            <p>12</p>
+        </div>
+        <div class="card">
+            <h3>Quiz</h3>
+            <p>35</p>
+        </div>
+        <div class="card">
+            <h3>Taux de réussite</h3>
+            <p>78%</p>
+        </div>
+    </div>
+
+    <!-- COURSE TABLE -->
+    <div class="table-container">
+        <h2>Gestion des cours</h2>
+        <br>
+        <table>
+            <tr>
+                <th>Cours</th>
+                <th>Inscrits</th>
+                <th>Moyenne</th>
+                <th>Taux réussite</th>
+                <th>Action</th>
+            </tr>
+            <tr>
+                <td>Marketing Digital</td>
+                <td>80</td>
+                <td>14/20</td>
+                <td>75%</td>
+                <td><button class="btn">Modifier</button></td>
+            </tr>
+            <tr>
+                <td>Développement Web</td>
+                <td>120</td>
+                <td>15/20</td>
+                <td>82%</td>
+                <td><button class="btn">Modifier</button></td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- STATISTICS -->
+    <div class="stats">
+        <div class="stat-box">
+            <h4>Moyenne Générale</h4>
+            <span>13.5 / 20</span>
+        </div>
+        <div class="stat-box">
+            <h4>Taux d'abandon</h4>
+            <span>12%</span>
+        </div>
+        <div class="stat-box">
+            <h4>Top étudiant</h4>
+            <span>Jean Dupont</span>
+        </div>
+    </div>
+
+</div>
+</body>
+</html>
